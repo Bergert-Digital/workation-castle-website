@@ -19,6 +19,10 @@
 		return;
 	}
 
+	// wp_localize_script() turns top-level scalars into strings, so "1" + w
+	// would concatenate. Convert once here.
+	var START_OF_WEEK = parseInt( L.startOfWeek, 10 ) || 0;
+
 	var DESKTOP = window.matchMedia( '(min-width: 700px)' );
 
 	function pad( n ) {
@@ -242,7 +246,7 @@
 		head.className = 'wc-rangepicker__weekdays';
 		for ( var w = 0; w < 7; w++ ) {
 			var wd = document.createElement( 'span' );
-			wd.textContent = L.weekdaysShort[ ( L.startOfWeek + w ) % 7 ];
+			wd.textContent = L.weekdaysShort[ ( START_OF_WEEK + w ) % 7 ];
 			head.appendChild( wd );
 		}
 		wrap.appendChild( head );
@@ -251,7 +255,7 @@
 		grid.className = 'wc-rangepicker__days';
 		grid.setAttribute( 'role', 'grid' );
 
-		var offset = ( new Date( month.getFullYear(), month.getMonth(), 1 ).getDay() - L.startOfWeek + 7 ) % 7;
+		var offset = ( new Date( month.getFullYear(), month.getMonth(), 1 ).getDay() - START_OF_WEEK + 7 ) % 7;
 		var daysIn = new Date( month.getFullYear(), month.getMonth() + 1, 0 ).getDate();
 
 		for ( var b = 0; b < offset; b++ ) {
