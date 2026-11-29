@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.1](https://github.com/Bergert-Digital/workation-castle-website/compare/v1.13.0...v1.13.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **availability:** start the date picker week on Monday ([1de4671](https://github.com/Bergert-Digital/workation-castle-website/commit/1de4671f6518b0424e15857a72b7b8f9a23816a7))
+* **availability:** start the date picker week on Monday ([#110](https://github.com/Bergert-Digital/workation-castle-website/issues/110)) ([67972c7](https://github.com/Bergert-Digital/workation-castle-website/commit/67972c7252c6d4a4e44ef07aa2c611d051dc12df))
+
 ## [1.13.0](https://github.com/Bergert-Digital/workation-castle-website/compare/v1.12.1...v1.13.0) (2026-11-25)
 
 
