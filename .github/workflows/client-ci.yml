@@ -11,4 +11,4 @@ on:
 
 jobs:
   seed:
-    uses: Bergert-Digital/pediment/.github/workflows/client-theme.yml@main
+    uses: BergBytes/pediment/.github/workflows/client-theme.yml@main

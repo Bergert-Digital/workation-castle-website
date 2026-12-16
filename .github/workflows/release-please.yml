@@ -46,6 +46,6 @@ jobs:
     if: ${{ needs.release-please.outputs.release_created == 'true' }}
     permissions:
       contents: write
-    uses: Bergert-Digital/pediment/.github/workflows/client-release.yml@main
+    uses: BergBytes/pediment/.github/workflows/client-release.yml@main
     with:
       tag: ${{ needs.release-please.outputs.tag_name }}

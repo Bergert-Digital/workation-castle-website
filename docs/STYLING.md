@@ -25,7 +25,7 @@ browse its files at:
 - **Locally:** `wp-content/plugins/pediment-plugin/` in your WordPress install (inside
   `wp-env`: `npx wp-env run cli wp plugin path pediment-plugin`). Read `styles/*.json`
   (the default named styles), `build/blocks/<block>/` and `templates/`.
-- **Upstream source:** <https://github.com/Bergert-Digital/pediment>. The design layer is
+- **Upstream source:** <https://github.com/BergBytes/pediment>. The design layer is
   documented in `docs/design-layer.md` there, the legacy-block conversion in
   `docs/convert.md`.
 

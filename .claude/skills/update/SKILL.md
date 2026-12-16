@@ -12,7 +12,7 @@ template has moved on. First-time onboarding is the `initialize` skill, not this
 **An update may only add.** Every file this skill touches is one the client is expected to
 extend, so no step here is allowed to remove client-authored content — Step 9 proves it.
 
-**Upstream template:** `https://github.com/Bergert-Digital/Pediment-Child-Theme.git`,
+**Upstream template:** `https://github.com/BergBytes/Pediment-Child-Theme.git`,
 branch `main`.
 
 All scratch files go under `.context/update/` (gitignored).
@@ -35,7 +35,7 @@ All scratch files go under `.context/update/` (gitignored).
 
 ```bash
 git remote get-url pediment-template 2>/dev/null \
-  || git remote add pediment-template https://github.com/Bergert-Digital/Pediment-Child-Theme.git
+  || git remote add pediment-template https://github.com/BergBytes/Pediment-Child-Theme.git
 git fetch pediment-template main
 ```
 
