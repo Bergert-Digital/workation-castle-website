@@ -5,7 +5,7 @@ Italian castle between Lake Como and Lake Lugano where teams work, gather and
 unwind.
 
 It is a standalone **Pediment client theme**. The
-[Pediment plugin](https://github.com/Bergert-Digital/pediment) ships the design
+[Pediment plugin](https://github.com/BergBytes/pediment) ships the design
 system, the shared blocks, the block templates and the seeding engine; this
 repository holds what is specific to this client:
 

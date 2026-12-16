@@ -6,7 +6,7 @@ and explicit user requests take precedence over this file.
 ## What this project is
 
 A standalone **Pediment client theme** — not a child theme. The
-[Pediment plugin](https://github.com/Bergert-Digital/pediment) ships the design system,
+[Pediment plugin](https://github.com/BergBytes/pediment) ships the design system,
 the shared blocks, the block templates and the seeding engine; you do **not** edit it.
 The full stack on a running site:
 
@@ -21,7 +21,7 @@ JavaScript package — you read it for reference and compose on top of it.
 
 To inspect plugin defaults, read the installed files in your local WordPress at
 `wp-content/plugins/pediment-plugin/` (`theme.json`, `src/blocks/`, `templates/`), or
-browse the monorepo: <https://github.com/Bergert-Digital/pediment>.
+browse the monorepo: <https://github.com/BergBytes/pediment>.
 
 The site's structure is declared in [`seed/manifest.php`](./seed/manifest.php) and its
 page content in `patterns/`. Both are generated or hand-written per the rules in
